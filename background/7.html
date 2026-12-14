@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    .promo-banner {
+      height: 300px;
+      border: 4px solid #ffffff;
+      padding: 25px;
+      box-sizing: border-box;
+      /* Layer 1: Right overlay image, Layer 2: Main full background */
+      background-image: 
+        url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800'), 
+        url('https://images.unsplash.com/photo-1511497584788-8767611136f6');
+      background-position: top right, center;
+      background-size: 200px 150px, cover;
+      background-repeat: no-repeat, no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      font-family: 'Georgia', serif;
+    }
+
+    .banner-title {
+      color: #ffffff;
+      font-size: 32px;
+      font-weight: bold;
+      letter-spacing: 2px;
+      margin: 0 0 20px 0;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    }
+
+    .text-box {
+      border: 2px solid #ffffff;
+      background-color: rgba(0, 0, 0, 0.4); /* Semi-transparent background for readability */
+      padding: 12px 20px;
+      color: #ffffff;
+      font-size: 16px;
+      font-family: Arial, sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="promo-banner">
+    <h1 class="banner-title">EXPLORE THE WORLD</h1>
+    <div class="text-box">
+      Adventure begins where your comfort zone ends.
+    </div>
+  </div>
+
+</body>
+</html>
